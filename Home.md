@@ -26,7 +26,10 @@ Estamos en el mar y tienes que colocar tus barcos en tu zona y el oponente hará
 tienes
 
 
-USO DE FICHEROS
+Respecto a los ficheros, se llaman _lalibreria.c_ y _lalibreria.h_ y deben llamarse así para compilar en el momento indicado.
+
+¿Y bueno, te atreves a a jugar?
+
 
 
 
