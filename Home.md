@@ -1,4 +1,5 @@
-# BIENVENIDO
+# BIENVENID@ A LA WIKIFLOTA
+https://github.com/aigora/twE105_1920-guerra_naval/blob/master/Logo.png
 ¿Cómo debe utilizar el código?
 Es simple, ya que es un juego conocido por los más jóvenes y niños, tiene que posicionar los barcos; van a haber 5 tipos de barcos cada uno tiene que posicionarse en una cantidad determinada de puntos/casillas:
 * PORTAVIONES 5
@@ -16,4 +17,4 @@ El juego no va a ser diferente del que se juega normalmente prescindiendo del or
 
 
 Si no jugaste nunca a este juego , la dinámica es muy sencilla:
-Estamos en el mar y tienes que colocar tus barcos en tu zona y el oponente hará lo mismo, pero no podrás ver los de tu enemigo y él tampoco. Posteriormente, atacarás disparando. El que logré *tocar* todos los barcos del oponente será el ganador. Por cierto, a medida que el juego se vaya desarrollando, se cantará **tocado si fue así y si no, **agua.
+Estamos en el mar y tienes que colocar tus barcos en tu zona y el oponente hará lo mismo, pero no podrás ver los de tu enemigo y él tampoco. Posteriormente, atacarás disparando. El que logré _tocar_ todos los barcos del oponente será el ganador. Por cierto, a medida que el juego se vaya desarrollando, se cantará _tocado_ si fue así y si no, _agua_.
