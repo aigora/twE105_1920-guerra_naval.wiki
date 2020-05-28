@@ -1,6 +1,6 @@
+ ![](https://github.com/aigora/twE105_1920-guerra_naval/blob/master/Logo.png)   
 # BIENVENID@ A LA WIKIFLOTA
-                       ![](https://github.com/aigora/twE105_1920-guerra_naval/blob/master/Logo.png)                       
-
+                      
 
 ¿Cómo debe utilizar el código?
 Es simple, ya que es un juego conocido por los más jóvenes y niños, tiene que posicionar los barcos; van a haber 5 tipos de barcos cada uno tiene que posicionarse en una cantidad determinada de puntos/casillas:
