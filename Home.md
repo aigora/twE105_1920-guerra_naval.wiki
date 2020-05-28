@@ -1,5 +1,5 @@
 # BIENVENID@ A LA WIKIFLOTA
-                        ![](https://github.com/aigora/twE105_1920-guerra_naval/blob/master/Logo.png)
+                       ![](https://github.com/aigora/twE105_1920-guerra_naval/blob/master/Logo.png)                       
 
 
 ¿Cómo debe utilizar el código?
@@ -23,9 +23,10 @@ El juego no va a ser diferente del que se juega normalmente prescindiendo del or
 Si no jugaste nunca a este juego , la dinámica es muy sencilla:
 Estamos en el mar y tienes que colocar tus barcos en tu zona y el oponente hará lo mismo, pero no podrás ver los de tu enemigo y él tampoco. Posteriormente, atacarás disparando. El que logré _tocar_ todos los barcos del oponente será el ganador. Por cierto, a medida que el juego se vaya desarrollando, se cantará _tocado_ si fue así y si no, _agua_.
 tienes
-- [x] Finish my changes
-- [ ] Push my commits to GitHub
-- [ ] Open a pull request
+
+
+USO DE FICHEROS
+
 
 
 
