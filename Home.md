@@ -25,7 +25,7 @@ Si no jugaste nunca a este juego , la dinámica es muy sencilla:
 Estamos en el mar y tienes que colocar tus barcos en tu zona y el oponente hará lo mismo, pero no podrás ver los de tu enemigo y él tampoco. Posteriormente, atacarás disparando. El que logré _tocar_ todos los barcos del oponente será el ganador. Por cierto, a medida que el juego se vaya desarrollando, se cantará _tocado_ ,si fue así y si no, _agua_.
 
 
-FICHEROS
+FICHEROS:
 Respecto a los ficheros, se llaman _lalibreria.c_ y _lalibreria.h_ y debe ser así para compilar, en el momento indicado.
 
 ¿Y bueno, te atreves a a jugar?
